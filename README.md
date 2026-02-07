@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Kritika 👋  
+### Cybersecurity student exploring the digital world and crafting sleek, cyber‑themed projects.
 
-<!--
-**Kritika-Shahi/Kritika-Shahi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## About Me  
+- BSc Cybersecurity & Networks student  
+- Learning web development (HTML, CSS, JS)  
+- Interested in digital systems, networking, and Linux  
+- Currently building cyber‑themed projects like **Cyber Depth**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Skills  
+- **Web:** HTML, CSS, JavaScript  
+- **Cyber:** Linux basics, networking fundamentals  
+- **Tools:** VS Code, Git, GitHub  
+- **Creative:** UI design, digital aesthetics, content creation  
+
+## Projects  
+🌐 **Cyber Depth** — A multi‑page cyber‑themed web experience  
+📁 More projects coming as I learn and grow  
+
+
+## 🔹 Connect With Me  
+[LinkedIn](https://www.linkedin.com/in/kritika-shahi-a21096399)
